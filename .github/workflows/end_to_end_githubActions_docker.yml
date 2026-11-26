@@ -2,10 +2,10 @@ name: Enterprise Playwright CI/CD Pipeline with Docker
 on:
   push:
     branches:
-      - main
+      - master
   pull_request:
     branches:
-      - main
+      - master
   workflow_dispatch:
     inputs:
       environment:
@@ -146,8 +146,8 @@ jobs:
     steps:
       - name: Checkout QA Automation Repository
         uses: actions/checkout@v4
-        with:
-          repository: jelifa26/pwautomation
+        # with:
+        #   repository: jelifa26/pwautomation
       - name: Pull Docker Image
         run: |
           
@@ -263,7 +263,7 @@ jobs:
             -e ENV=stage \
             -v ${{ github.workspace }}/reports:/app/reports \
             -v ${{ github.workspace }}/allure-results:/app/allure-results \
-           jelifa26/pwautomation :latest
+           jelifa26/pwautomation:latest
       - name: Generate Allure Report
         if: always()
         run: |
