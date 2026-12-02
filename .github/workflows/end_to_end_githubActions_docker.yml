@@ -146,8 +146,8 @@ jobs:
     steps:
       - name: Checkout QA Automation Repository
         uses: actions/checkout@v4
-        # with:
-        #   repository: jelifa26/pwautomation
+        with:
+          repository: leemajelifa/PlaywrightAutomationFW
       - name: Pull Docker Image
         run: |
           
