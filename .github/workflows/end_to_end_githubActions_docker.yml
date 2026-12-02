@@ -2,10 +2,10 @@ name: Enterprise Playwright CI/CD Pipeline with Docker
 on:
   push:
     branches:
-      - master
+      - main
   pull_request:
     branches:
-      - master
+      - main
   workflow_dispatch:
     inputs:
       environment:
@@ -263,7 +263,7 @@ jobs:
             -e ENV=stage \
             -v ${{ github.workspace }}/reports:/app/reports \
             -v ${{ github.workspace }}/allure-results:/app/allure-results \
-           jelifa26/pwautomation:latest
+            jelifa26/pwautomation:latest
       - name: Generate Allure Report
         if: always()
         run: |
