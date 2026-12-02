@@ -1,0 +1,72 @@
+[
+  {
+    id: 8724253,
+    name: 'Ishita Rao',
+    email: 'ishita_rao_35405@mehta.example',
+    gender: 'female',
+    status: 'inactive'
+  },
+  {
+    id: 8724251,
+    name: 'Dhruv Reddy',
+    email: 'dhruv_reddy_80561@reddy.example',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8724249,
+    name: 'Ravi Patel',
+    email: 'ravi_patel_42940@mehta.example',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8724247,
+    name: 'Vihaan Pillai',
+    email: 'vihaan_pillai_55099@sharma.example',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8724246,
+    name: 'Priya Verma',
+    email: 'priya_verma_5497@singh.example',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8724245,
+    name: 'Shanti Singh',
+    email: 'shanti_singh_8850@bose.example',
+    gender: 'female',
+    status: 'inactive'
+  },
+  {
+    id: 8724244,
+    name: 'Vivaan Iyer',
+    email: 'vivaan_iyer_59147@kapoor.example',
+    gender: 'male',
+    status: 'inactive'
+  },
+  {
+    id: 8724243,
+    name: 'Diya Gupta',
+    email: 'diya_gupta_97789@mehta.example',
+    gender: 'female',
+    status: 'active'
+  },
+  {
+    id: 8724242,
+    name: 'Vivaan Sharma',
+    email: 'vivaan_sharma_38149@patel.example',
+    gender: 'male',
+    status: 'active'
+  },
+  {
+    id: 8724241,
+    name: 'Aadhya Naidu',
+    email: 'aadhya_naidu_42815@verma.example',
+    gender: 'female',
+    status: 'inactive'
+  }
+]

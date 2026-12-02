@@ -1,0 +1,7 @@
+{
+  id: 8726570,
+  name: 'liza Meral',
+  email: 'leelu@gmail.com',
+  gender: 'female',
+  status: 'active'
+}
