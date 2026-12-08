@@ -2,7 +2,7 @@
  *
  *                 ENTERPRISE PLAYWRIGHT + DEV APPLICATION CI/CD PIPELINE with Docker
  *
- *  Author  : Nishant Goel
+ *  Author  : Leema Jelifa
  *  Purpose : Enterprise CI/CD Demonstration
  *
  *  Pipeline Flow
@@ -60,7 +60,7 @@ pipeline {
 
         NODEJS_HOME = tool 'NodeJs'
         
-        JAVA_HOME  = tool 'jdk17'
+        JAVA_HOME  = tool 'jdk21'
 
     }
 
